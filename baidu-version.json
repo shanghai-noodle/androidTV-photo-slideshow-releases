@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "1.0.63",
-  "sha256": "fd56ba12e45a792550aae179a3ce6b57c5afd0a45ceae9f08e8eab477d0c8ee5",
+  "versionCode": 64,
+  "versionName": "1.0.64",
+  "sha256": "88e590c5953229d8c8a7fc30cda23142078771d0d5b5244a3b0413d48280b5c3",
   "apkUrl": "https://github.com/shanghai-noodle/androidTV-photo-slideshow-releases/releases/latest/download/baidu-photos-tv-slideshow.apk",
   "giteeApkUrl": "https://gitee.com/shanghai-noodle/androidTV-photo-slideshow-releases/releases/download/v1.0.0/baidu-photos-tv-slideshow.apk"
 }
