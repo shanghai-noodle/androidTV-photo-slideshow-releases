@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "1.0.69",
-  "sha256": "6f65e336adde77b5e6c32594bb0e4011c8db5802b1fcd640cf6ce6f6f6f8c9c8",
+  "versionCode": 71,
+  "versionName": "1.0.71",
+  "sha256": "0297605d816f3ce308cefd240b16b0d2272d0b1cc1dc296748f5738196920b00",
   "apkUrl": "https://github.com/shanghai-noodle/androidTV-photo-slideshow-releases/releases/latest/download/google-photos-tv-slideshow.apk",
   "giteeApkUrl": "https://gitee.com/shanghai-noodle/androidTV-photo-slideshow-releases/releases/download/v1.0.0/google-photos-tv-slideshow.apk"
 }
